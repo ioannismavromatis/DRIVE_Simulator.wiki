@@ -1,9 +1,9 @@
 
 ## Welcome to the DRIVE Simulation Framework wiki!
 
-This wiki contains a quick guide of how to import a map from OpenStreetMap, generate a scenario with SUMO traffic generator, and import that scenario in DRIVE. It is assumed that a working SUMO installation exists in the user's system and that MATLAB is already installed. For more information about installing SUMO, please refer to [link](https://sumo.dlr.de/userdoc/Downloads.html). Similarly, for MATLAB refer to [MATLAB Support webpage](https://uk.mathworks.com/support.html)
+This wiki contains a quick guide of how to import a map from OpenStreetMap, generate a scenario with SUMO traffic generator, and import that scenario in DRIVE. It is assumed that a working SUMO installation exists in the user's system and that MATLAB is already installed. For more information about SUMO installation, please refer to the official [documentation ](https://sumo.dlr.de/docs/index.html) and the Eclipse SUMO [website](https://www.eclipse.org/sumo/). Similarly, for MATLAB refer to [MATLAB Support webpage](https://uk.mathworks.com/support.html)
 
-There are many different ways of exporting OpenStreetMap maps and generating SUMO scenarios. Over here, we will show one of them as an example. For more information, the documentation pages from [OpenStreetMap](https://www.openstreetmap.org/help) and [SUMO](https://sumo.dlr.de/wiki/SUMO_User_Documentation) can be consulted.
+There are many different ways of exporting OpenStreetMap maps and generating SUMO scenarios. Over here, we will show one of them as an example. For more information, the documentation pages from [OpenStreetMap](https://www.openstreetmap.org/help) and [SUMO](https://sumo.dlr.de/docs/index.html) can be consulted.
 
 More information about the DRIVE framework, how to modify the different scenario parameters, and the existing functionalities can be found in the [User Manual](https://github.com/ioannismavromatis/DRIVE_Simulator/blob/master/userManualDRIVE.pdf), provided within the official repository.
 
