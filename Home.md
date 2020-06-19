@@ -1,11 +1,11 @@
 
-## Welcome to the SMARTER Simulation Framework wiki!
+## Welcome to the DRIVE Simulation Framework wiki!
 
-This wiki contains a quick guide of how to import a map from OpenStreetMap, generate a scenario with SUMO traffic generator and import that scenario in SMARTER. It is assumed that a working SUMO installation exists in the user's system and that MATLAB is already installed. For more information about installing SUMO, please refer to [link](https://sumo.dlr.de/userdoc/Downloads.html). Similarly, for MATLAB refer to [MATLAB Support webpage](https://uk.mathworks.com/support.html)
+This wiki contains a quick guide of how to import a map from OpenStreetMap, generate a scenario with SUMO traffic generator, and import that scenario in DRIVE. It is assumed that a working SUMO installation exists in the user's system and that MATLAB is already installed. For more information about installing SUMO, please refer to [link](https://sumo.dlr.de/userdoc/Downloads.html). Similarly, for MATLAB refer to [MATLAB Support webpage](https://uk.mathworks.com/support.html)
 
 There are many different ways of exporting OpenStreetMap maps and generating SUMO scenarios. Over here, we will show one of them as an example. For more information, the documentation pages from [OpenStreetMap](https://www.openstreetmap.org/help) and [SUMO](https://sumo.dlr.de/wiki/SUMO_User_Documentation) can be consulted.
 
-More information about the SMARTER framework, how to modify the different scenario parameters, and the existing functionalities can be found in the [User Manual](https://github.com/ioannismavromatis/smarterSimulator/blob/master/userManualSMARTER.pdf), provided within the official repository.
+More information about the DRIVE framework, how to modify the different scenario parameters, and the existing functionalities can be found in the [User Manual](https://github.com/ioannismavromatis/DRIVE_Simulator/blob/master/userManualDRIVE.pdf), provided within the official repository.
 
 ### Step 1: Download a map from OpenStreetMap
 1. Navigate to the desired map within [OpenStreetMap Export Tool](https://www.openstreetmap.org/export).
@@ -62,9 +62,9 @@ randomTrips.py --net-file=map.net.xml --additional-files=additional.type.xml --o
 4. Save the file with the name *javaclasspath.txt* in the preferences directory of Matlab. This can be identified using the *prefdir* command on the MATLAB command window.
 5. Restart MATLAB, so that the new static Java path takes effect. 
 
-### Step 4: Configure SMARTER simulation framework
-1. Download SMARTER from the [official repository](https://github.com/ioannismavromatis/smarterSimulator).
-2. Modify the *simSettings.m* file in the root folder of SMARTER:
+### Step 4: Configure DRIVE simulation framework
+1. Download DRIVE from the [official repository](https://github.com/ioannismavromatis/DRIVE_Simulator).
+2. Modify the *simSettings.m* file in the root folder of DRIVE:
 	* *SIMULATOR.sumoPath* should point to the SUMO_HOME path, as configured during SUMO's installation.
 	* *SIMULATOR.scenario* can be modified to show to the required scenario function (currently being found in *modeToolbox* directory).
 	* *SIMULATOR.parallelRun* can be modified to choose parallel or serial execution of the framework.
@@ -75,7 +75,7 @@ randomTrips.py --net-file=map.net.xml --additional-files=additional.type.xml --o
 4. Add the different communication planes that will be used during the simulation:
 	* All the communication planes should be either femtocell or macrocell planes.
 	* All the configuration files should be added in the *ratToolbox/available/* directory.
-	* Downloading SMARTER from the official repository, one template for each communication plane can be found. These templates can be used as starting points and modified accordingly.
+	* Downloading DRIVE from the official repository, one template for each communication plane can be found. These templates can be used as starting points and modified accordingly.
 
 ### Step 5: Run the simulation
-1. In order to run the simulation, the *runSimulator.m* should be called from SMARTER root folder.
+1. In order to run the simulation, the *runSimulator.m* should be called from the DRIVE root folder.
