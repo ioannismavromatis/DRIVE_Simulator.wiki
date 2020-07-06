@@ -62,7 +62,17 @@ randomTrips.py --net-file=map.net.xml --additional-files=additional.type.xml --o
 4. Save the file with the name *javaclasspath.txt* in the preferences directory of Matlab. This can be identified using the *prefdir* command on the MATLAB command window.
 5. Restart MATLAB, so that the new static Java path takes effect. 
 
-### Step 4: Configure DRIVE simulation framework
+### Step 4: Compile MEX files
+One of the external libraries used by DRIVE (_segment_intersection_), utilises several functions written in MEX C. These functions should be compiled as binary MEX files before the execution. To do that:
+1. Navigate to the root folder of DRIVE.
+2. Run the commands:
+```
+mex -v ./externalToolbox/segment_intersection/segment_intersect_test.c
+mex -v ./externalToolbox/segment_intersection/segments_intersect_test.c
+mex -v ./externalToolbox/segment_intersection/segments_intersect_test_vector.c
+```
+
+### Step 5: Configure DRIVE simulation framework
 1. Download DRIVE from the [official repository](https://github.com/ioannismavromatis/DRIVE_Simulator).
 2. Modify the *simSettings.m* file in the root folder of DRIVE:
 	* *SIMULATOR.sumoPath* should point to the SUMO_HOME path, as configured during SUMO's installation.
@@ -77,5 +87,5 @@ randomTrips.py --net-file=map.net.xml --additional-files=additional.type.xml --o
 	* All the configuration files should be added in the *ratToolbox/available/* directory.
 	* Downloading DRIVE from the official repository, one template for each communication plane can be found. These templates can be used as starting points and modified accordingly.
 
-### Step 5: Run the simulation
+### Step 6: Run the simulation
 1. In order to run the simulation, the *runSimulator.m* should be called from the DRIVE root folder.
